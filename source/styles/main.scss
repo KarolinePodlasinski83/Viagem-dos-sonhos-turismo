@@ -1,0 +1,326 @@
+@use "sass:color";
+@use 'variaveis' as variaveis;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: variaveis.$fonte-principal;
+}
+
+/* HEADER */
+header {
+    background-color: variaveis.$azul-escuro;
+    color: #fff;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: variaveis.$padding-container;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: variaveis.$azul-ciano;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* SOBRE */
+.sobre {
+    text-align: center;
+    padding: variaveis.$padding-secao;
+    background: #f2f2f2;
+}
+
+.sobre h2 {
+    font-size: 28px;
+    color: variaveis.$azul-escuro;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* PROMOÇÕES */
+.promocoes {
+    padding: variaveis.$padding-secao;
+    background: #fff;
+    text-align: center;
+}
+
+.promocoes h2 {
+    font-size: 28px;
+    color: variaveis.$azul-escuro;
+    margin-bottom: 30px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pacote {
+    background: #78ecec;
+    border-radius: variaveis.$radius-padrao;
+    overflow: hidden;
+    box-shadow: variaveis.$sombra-card;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.pacote:hover {
+    transform: translateY(-5px);
+    box-shadow: variaveis.$sombra-card-hover;
+}
+
+.pacote img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.pacote h3 {
+    color: variaveis.$azul-escuro;
+    margin: 10px 0;
+    padding: 0 15px;
+}
+
+.pacote p {
+    padding: 0 15px 15px;
+    color: #555;
+}
+
+/* CONTATO */
+.contato {
+    padding: 50px 20px;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+.contato h2 {
+    color: variaveis.$azul-escuro;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+label {
+    margin: 10px 0 5px;
+    font-weight: 500;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: variaveis.$radius-botao;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: variaveis.$azul-escuro;
+    color: #fff;
+    border: none;
+    border-radius: variaveis.$radius-botao;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #007bb5;
+}
+
+/* FOOTER */
+footer {
+    background: variaveis.$azul-escuro;
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-left, .footer-center, .footer-right {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+}
+
+.footer-left h3, .footer-center h3 {
+    margin-bottom: 15px;
+    color: variaveis.$azul-ciano;
+}
+
+.footer-left p {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* ICONES DE REDES SOCIAIS — SEM RISCOS */
+.footer-center {
+    text-align: center;
+}
+
+.footer-center .social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px; /* controla o espaçamento */
+}
+
+.footer-center .social a {
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    transition: color 0.3s;
+    font-size: 24px;
+}
+
+.footer-center .social a:hover {
+    color: variaveis.$azul-ciano;
+}
+
+/* ÍCONE VERCEL */
+.vercel-icon {
+    width: 28px;
+    filter: brightness(0) invert(1);
+    transition: 0.3s;
+}
+
+.vercel-icon:hover {
+    filter: brightness(0) saturate(100%) invert(62%) sepia(89%) saturate(749%) hue-rotate(165deg) brightness(92%) contrast(92%);
+}
+
+.footer-right {
+    text-align: right;
+    align-self: flex-end;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contratacao {
+    background-color: variaveis.$verde-contratacao;
+    color: #fff;
+    border-radius: variaveis.$radius-pill;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contratacao:hover {
+    background-color: color.adjust(variaveis.$verde-contratacao, $lightness: -10%);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        background-color: variaveis.$azul-escuro;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        padding: 10px 0;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .menu li {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .menu li a {
+        display: block;
+        padding: 5px 20px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-left, .footer-center, .footer-right {
+        min-width: 100%;
+        margin: 10px 0;
+    }
+
+    .footer-right {
+        text-align: center;
+        align-self: auto;
+    }
+
+    .footer-center .social {
+        gap: 18px;
+    }
+}

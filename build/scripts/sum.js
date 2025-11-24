@@ -1,0 +1,1 @@
+function ಠ_ಠ976(o,r){return o+r}module.ಠ_ಠ977=ಠ_ಠ976;
